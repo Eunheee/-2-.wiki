@@ -11,16 +11,30 @@ Report_2013130196 최은희
  적어도 원하는 정보는 찾아내고, 크롤링할 수 있을 것이라 예상된다.   
 
 3)How would you improve the system in the future	
- 완벽하게 구현해내지는 못하였기 때문에, 후에 더 효율성이 좋은 알고리즘을 생각해서 시간 복잡도가 낮은 프로그램을 구현해보고 싶다. 
-4)Self evaluation form
-Submit a github account (10): 8(하루 지각 제출)
-• Commit source code displaying menu (10): 10 
-• Commit the first draft of manual (10): 10
-• Read data files (20): 20
-• Statistics (20):20
-• Top 5 most tweeted words (10):10
-• Top 5 most tweeted users (5):5
-• Find all users who mentioned a word (10):10 
-• Find all users who are friend of the above user (5):5
-• Top 5 strongly connected components (10):0
-• Find shortest path from a user (id) (10):0
+
+완벽하게 구현해내지는 못하였기 때문에, 후에 더 효율성이 좋은 알고리즘을 생각해서 시간 복잡도가 낮은 프로그램을 구현해보고 싶다
+
+4)Self evaluation form  
+
+Submit a github account (10): 8(하루 지각 제출)  
+
+• Commit source code displaying menu (10): 10   
+
+• Commit the first draft of manual (10): 10  
+
+• Read data files (20): 20  
+
+• Statistics (20):20  
+
+• Top 5 most tweeted words (10):10   
+
+• Top 5 most tweeted users (5):5  
+
+• Find all users who mentioned a word (10):10   
+
+• Find all users who are friend of the above user (5):5  
+
+• Top 5 strongly connected components (10):0  
+
+• Find shortest path from a user (id) (10):0  
+
