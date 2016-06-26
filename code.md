@@ -4,7 +4,7 @@ human = [] # human = [ [사용자, [친구들], [트윗틀] ] ]
 userinfo = {} # {usernum,username}  
 tweetdic = {} # { (단어, 횟수 )}    
 selecteduser = [] # for question 4, 5  
-removeduser = []  `
+removeduser = []`
 
 def datamining():    
     global human #전체 목록   
