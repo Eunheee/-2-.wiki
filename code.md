@@ -1,4 +1,8 @@
+
+***
 # -*- coding:utf-8 -*-
+
+***
 
 human = [] # human = [ [사용자, [친구들], [트윗틀] ] ]  
 userinfo = {} # {usernum,username}  
@@ -381,3 +385,8 @@ def func99():
 	print("99번실행")	
 
 main()`
+
+***
+
+***
+````````
