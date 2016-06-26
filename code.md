@@ -6,31 +6,31 @@ tweetdic = {} # { (단어, 횟수 )}
 selecteduser = [] # for question 4, 5  
 removeduser = []  
 
-  def datamining():  
-    global human #전체 목록 
-    ftxt = open('friend.txt')
-    wtxt = open('word.txt')
-    f = open('new.txt','w')
-    utxt = open('user.txt')
-    global userinfo
-    # initiate
-    human =[]
-    userinfo= {}
-    selecteduser = []
-    removeduser = []
-    ## make userinfo dictionary
-    while 1:
-        line = utxt.readline()
-        if not line: break
-        line = line.rstrip('\n')
-        usernum = line #user number
-        line = utxt.readline() 
-        line = utxt.readline() #user name
-        line = line.rstrip('\n')
-        username = line
-        userinfo[usernum] = username # make dictionary
-        line = utxt.readline() #빈 줄 
-        if not line: break
+  def datamining():    
+    global human #전체 목록   
+    ftxt = open('friend.txt')  
+    wtxt = open('word.txt')  
+    f = open('new.txt','w')  
+    utxt = open('user.txt')  
+    global userinfo  
+    # initiate  
+    human =[]  
+    userinfo= {}  
+    selecteduser = []  
+    removeduser = []  
+    ## make userinfo dictionary  
+    while 1:  
+        line = utxt.readline()  
+        if not line: break  
+        line = line.rstrip('\n')  
+        usernum = line #user number  
+        line = utxt.readline()   
+        line = utxt.readline() #user name  
+        line = line.rstrip('\n')  
+        username = line  
+        userinfo[usernum] = username # make dictionary  
+        line = utxt.readline() #빈 줄   
+        if not line: break  
 
     #### 친구 추가 ###
     line = ftxt.readline()
@@ -91,56 +91,56 @@ removeduser = []
     wtxt.close()
 
 
-def main():
-    print("\nterm project 으니")
-    print("0. Read data files")
-    print("1. display statistics")
-    print("2. Top 5 most tweeted words")
-    print("3. Top 5 most tweeted users")
-    print("4. Find users who tweeted a word")
-    print("5. Find all people who are friends of the above users")
-    print("6. Delete all mentions of a word")
-    print("7. Delete all users who mentioned a word")
-    print("8. Find strongly connected components")
-    print("9. Find shortest path from a given user")
-    print("99. Quit\n")
-    select = input("Select Menu: ")
-    if select == 0:
-    	func0()
-    	main()
-    elif select == 1:
-    	func1()
-    	main()
-    elif select == 2:
-    	func2()
-    	main()
-    elif select == 3:
-    	func3()
-    	main()
-    elif select == 4:
-    	func4()
-    	main()
-    elif select == 5:
-    	func5()
-    	main()
-    elif select == 6:
-    	func6()
-    	main()
-    elif select == 7:
-    	func7()
-    	main()
-    elif select == 8:
-    	func8()
-    	main()
-    elif select == 9:
-    	func9()
-    	main()
-    elif select == 99:
-    	func99()
-    	main()
-    else :
-    	print("제대로 입력해주세요")
-    	main()
+def main():  
+    print("\nterm project 으니")  
+    print("0. Read data files")  
+    print("1. display statistics")  
+    print("2. Top 5 most tweeted words")  
+    print("3. Top 5 most tweeted users")  
+    print("4. Find users who tweeted a word")  
+    print("5. Find all people who are friends of the above users")  
+    print("6. Delete all mentions of a word")  
+    print("7. Delete all users who mentioned a word")  
+    print("8. Find strongly connected components")  
+    print("9. Find shortest path from a given user")  
+    print("99. Quit\n")  
+    select = input("Select Menu: ")  
+    if select == 0:  
+    	func0()  
+    	main()  
+    elif select == 1:  
+    	func1()  
+    	main()  
+    elif select == 2:  
+    	func2()  
+    	main()  
+    elif select == 3:  
+    	func3()  
+    	main()  
+    elif select == 4:  
+    	func4()  
+    	main()  
+    elif select == 5:  
+    	func5()  
+    	main()  
+    elif select == 6:  
+    	func6()  
+    	main()  
+    elif select == 7:  
+    	func7()  
+    	main()  
+    elif select == 8:  
+    	func8()  
+    	main()  
+    elif select == 9:  
+    	func9()  
+    	main()  
+    elif select == 99:  
+    	func99()  
+    	main()  
+    else :  
+    	print("제대로 입력해주세요")  
+    	main()  
 
 def func0():
     global totaluser
